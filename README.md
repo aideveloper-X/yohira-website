@@ -9,7 +9,7 @@ Responsive bilingual (Japanese / English) business website for **YOHIRA**, an in
 - Software development, AI, automation, web and IT outsourcing service sections
 - Contact form that opens an email draft (does not transmit or store submissions)
 - SEO metadata, Open Graph, JSON-LD, sitemap, robots.txt, favicon and 404 page
-- Custom hero artwork
+- Custom SVG SVG hero artwork (optimized and lightweight)
 
 ## Run locally on macOS (Apple Silicon) with VS Code
 1. Clone or download this repository.
