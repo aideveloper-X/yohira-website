@@ -1,5 +1,10 @@
 # YOHIRA Website
 
+## Open a browser preview
+
+- **Quick browser preview:** [https://html-preview.github.io/?url=https://github.com/aideveloper-X/yohira-website/blob/main/index.html](https://html-preview.github.io/?url=https://github.com/aideveloper-X/yohira-website/blob/main/index.html) (uses a third-party HTML preview service).
+- **Permanent GitHub Pages URL:** https://aideveloper-x.github.io/yohira-website/ (available after enabling GitHub Pages in Settings → Pages, using `main` and `/ (root)`).
+
 Responsive bilingual (Japanese / English) business website for **YOHIRA**, an independent sole proprietorship based in Japan.
 
 ## Included
